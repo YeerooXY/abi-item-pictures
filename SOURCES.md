@@ -4,8 +4,11 @@ Every picture comes from the Arena Breakout Infinite Wiki (arena-breakout-infini
 
 | Item | Wiki page | Original file |
 |---|---|---|
+| 03 Heavy Tactical Helmet | [03 Heavy Tactical Helmet](https://arena-breakout-infinite.fandom.com/wiki/03_Heavy_Tactical_Helmet) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/6/67/03_Heavy_Tactical_Helmet.png) |
 | A Box of Nails | [A Box of Nails](https://arena-breakout-infinite.fandom.com/wiki/A Box of Nails) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/4/49/A_Box_of_Nails.png) |
+| ACE31 Assault Rifle | [ACE31 Assault Rifle](https://arena-breakout-infinite.fandom.com/wiki/ACE31_Assault_Rifle) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/c/c8/ACE31.png) |
 | Acoustic Panel | [Acoustic Panel](https://arena-breakout-infinite.fandom.com/wiki/Acoustic Panel) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/8/8f/Acoustic_Panel.png) |
+| AK-102 Assault Rifle | [AK-102 Assault Rifle](https://arena-breakout-infinite.fandom.com/wiki/AK-102_Assault_Rifle) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/0/06/AK102.png) |
 | Awl | [Awl](https://arena-breakout-infinite.fandom.com/wiki/Awl) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/a/a1/Awl.png) |
 | Bag of Cement | [Bag of Cement](https://arena-breakout-infinite.fandom.com/wiki/Bag of Cement) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/f/f5/Bag_of_Cement.png) |
 | Battery | [Battery](https://arena-breakout-infinite.fandom.com/wiki/Battery) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/6/6d/Battery.png) |
@@ -37,6 +40,7 @@ Every picture comes from the Arena Breakout Infinite Wiki (arena-breakout-infini
 | Desk Clock | [Desk Clock](https://arena-breakout-infinite.fandom.com/wiki/clock) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/3/35/Clock.png) |
 | Diamond Ring | [Diamond Ring](https://arena-breakout-infinite.fandom.com/wiki/Ring) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/2/29/Ring.webp) |
 | Electric Drill | [Electric Drill](https://arena-breakout-infinite.fandom.com/wiki/Electric Drill) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/d/d8/Electric_Drill.png) |
+| F57 Pistol | [F57 Pistol](https://arena-breakout-infinite.fandom.com/wiki/F57_Pistol) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/4/4a/F57.png) |
 | Flash Drive | [Flash Drive](https://arena-breakout-infinite.fandom.com/wiki/Flash Drive) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/1/1e/Flash_Drive.png) |
 | Flashlight | [Flashlight](https://arena-breakout-infinite.fandom.com/wiki/Flashlight) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/4/4d/Flashlight.png) |
 | Floppy Disk | [Floppy Disk](https://arena-breakout-infinite.fandom.com/wiki/Floppy Disk) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/f/f0/Floppy_Disk.png) |
@@ -68,11 +72,13 @@ Every picture comes from the Arena Breakout Infinite Wiki (arena-breakout-infini
 | Large-Caliber Artillery Gunpowder Pack | [Large-Caliber Artillery Gunpowder Pack](https://arena-breakout-infinite.fandom.com/wiki/Large-Caliber Artillery Gunpowder Pack) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/a/a6/Large-Caliber_Artillery_Gunpowder_Pack.png) |
 | Laser Pointer Module | [Laser Pointer Module](https://arena-breakout-infinite.fandom.com/wiki/Laser_Pointer_Module) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/3/37/Laser_Pointer_Module_ICON.png) |
 | Lighter | [Lighter](https://arena-breakout-infinite.fandom.com/wiki/Lighter) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/c/c4/Lighter.png) |
+| MAC-10 Micro SMG | [MAC-10 Micro SMG](https://arena-breakout-infinite.fandom.com/wiki/MAC-10_Micro_SMG) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/6/62/MAC10.png) |
 | Magnet | [Magnet](https://arena-breakout-infinite.fandom.com/wiki/Magnet) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/8/8c/Magnet.png) |
 | Matches | [Matches](https://arena-breakout-infinite.fandom.com/wiki/Matches) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/a/aa/Matches.png) |
 | Measuring Tape | [Measuring Tape](https://arena-breakout-infinite.fandom.com/wiki/Measuring Tape) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/5/5b/Measuring_Tape.png) |
 | Metal Heart | [Metal Heart](https://arena-breakout-infinite.fandom.com/wiki/Metal_Heart) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/a/a4/Metal_Heart.png) |
 | Metal Lighter | [Metal Lighter](https://arena-breakout-infinite.fandom.com/wiki/Metal Lighter) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/0/0a/Metal_Lighter.png) |
+| ML Lever-Action Rifle | [ML Lever-Action Rifle](https://arena-breakout-infinite.fandom.com/wiki/ML_Lever-Action_Rifle) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/8/88/ML_Lever-Action_Rifle.png) |
 | MP Tools | [MP Tools](https://arena-breakout-infinite.fandom.com/wiki/MP Tools) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/b/bc/MP_Tools.png) |
 | Nitrocellulose | [Nitrocellulose](https://arena-breakout-infinite.fandom.com/wiki/Nitrocellulose) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/9/9d/Nitrocellulose.png) |
 | Nut | [Nut](https://arena-breakout-infinite.fandom.com/wiki/Nut) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/d/d7/Nut.png) |
@@ -104,6 +110,7 @@ Every picture comes from the Arena Breakout Infinite Wiki (arena-breakout-infini
 | Sealing Foam | [Sealing Foam](https://arena-breakout-infinite.fandom.com/wiki/Sealing Foam) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/0/0b/Sealing_Foam.png) |
 | Semiconductor Chip | [Semiconductor Chip](https://arena-breakout-infinite.fandom.com/wiki/Semiconductor Chip) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/c/c8/Semiconductor_Chip.png) |
 | Sergey 1 Satellite Model | [Sergey 1 Satellite Model](https://arena-breakout-infinite.fandom.com/wiki/Sergey 1 Satellite Model) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/0/0c/Sergey_Model.png) |
+| SG550 Assault Rifle | [SG550 Assault Rifle](https://arena-breakout-infinite.fandom.com/wiki/SG550_Assault_Rifle) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/9/97/SG550.png) |
 | Shears | [Shears](https://arena-breakout-infinite.fandom.com/wiki/Shears) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/d/d1/Shears.png) |
 | Silicone Tube | [Silicone Tube](https://arena-breakout-infinite.fandom.com/wiki/Silicone Tube) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/c/ce/Silicone_Tube.png) |
 | Silver Badge | [Silver Badge](https://arena-breakout-infinite.fandom.com/wiki/Silver Badge) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/b/bd/Silver_Badge.png) |
@@ -121,12 +128,14 @@ Every picture comes from the Arena Breakout Infinite Wiki (arena-breakout-infini
 | Studio Monitor | [Studio Monitor](https://arena-breakout-infinite.fandom.com/wiki/Studio Monitor) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/7/7c/Studio_Monitor.png) |
 | T-147 Individual Communication Device | [T-147 Individual Communication Device](https://arena-breakout-infinite.fandom.com/wiki/T-147 Individual Communication Device) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/f/f1/Indiv_Comm.png) |
 | T-Shaped Plug | [T-Shaped Plug](https://arena-breakout-infinite.fandom.com/wiki/T-Shaped Plug) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/b/b2/T-Shaped_Plug.png) |
+| T79 Micro SMG | [T79 Micro SMG](https://arena-breakout-infinite.fandom.com/wiki/T79_Micro_SMG) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/a/a7/T79.png) |
 | Tape | [Tape](https://arena-breakout-infinite.fandom.com/wiki/Tape) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/4/4f/Tape.png) |
 | Titanium Alloy Plate | [Titanium Alloy Plate](https://arena-breakout-infinite.fandom.com/wiki/Titanium_Alloy_Plate) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/8/8a/T-Alloy.PNG) |
 | Toolbox | [Toolbox](https://arena-breakout-infinite.fandom.com/wiki/Toolbox) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/4/46/Toolbox.png) |
 | Toolkit | [Toolkit](https://arena-breakout-infinite.fandom.com/wiki/Toolkit) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/a/a7/Toolkit.png) |
 | Typewriter | [Typewriter](https://arena-breakout-infinite.fandom.com/wiki/Typewriter) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/0/04/Typewriter.png) |
 | UPS Unit | [UPS Unit](https://arena-breakout-infinite.fandom.com/wiki/UPS Unit) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/4/48/UPS_Unit.png) |
+| Vector 45 Micro SMG | [Vector 45 Micro SMG](https://arena-breakout-infinite.fandom.com/wiki/Vector_45_Micro_SMG) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/d/da/Vector_45.png) |
 | VGA Display Cable | [VGA Display Cable](https://arena-breakout-infinite.fandom.com/wiki/VGA Display Cable) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/a/a8/VGA_Display_Cable.png) |
 | Wood Board | [Wood Board](https://arena-breakout-infinite.fandom.com/wiki/Wood Board) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/b/b4/Wood_Board.png) |
 | Working LCD | [Working LCD](https://arena-breakout-infinite.fandom.com/wiki/Working LCD) | [file](https://static.wikia.nocookie.net/arena-breakout-infinite/images/5/5a/Working_LCD.png) |
